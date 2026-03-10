@@ -1,0 +1,20 @@
+# Dépendances
+/vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WordPress
+wp-content/
+*.log
+
+# Tests
+/phpcs.xml
+/phpunit.xml
