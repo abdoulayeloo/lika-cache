@@ -1,13 +1,13 @@
 {
-    "name": "ablayelo/lika-cache",
+    "name": "lika/lika-cache",
     "description": "Extension WordPress légère de mise en cache de pages HTML statiques. Sert des fichiers HTML pré-générés pour des performances optimales.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
-    "homepage": "https://github.com/ablayelo/lika-cache",
+    "homepage": "https://github.com/abdoulayelo/lika-cache",
     "authors": [
         {
-            "name": "Ablaye Lo",
-            "homepage": "https://ablayelo.com"
+            "name": "Abdoulaye Lo",
+            "homepage": "https://ifarame.com"
         }
     ],
     "keywords": [
@@ -44,7 +44,7 @@
         "sort-packages": true
     },
     "support": {
-        "issues": "https://github.com/ablayelo/lika-cache/issues",
-        "source": "https://github.com/ablayelo/lika-cache"
+        "issues": "https://github.com/abdoulayelo/lika-cache/issues",
+        "source": "https://github.com/abdoulayelo/lika-cache"
     }
 }
